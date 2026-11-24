@@ -146,9 +146,55 @@
 // }
 
 
-const age = 23;
+// const age = 23;
 
-age >= 18 ? console.log("Nagykorú vagy") : console.log("Kiskorú vagy");
-const drink = age >= 18 ? "sör" : "üdítő";
+// age >= 18 ? console.log("Nagykorú vagy") : console.log("Kiskorú vagy");
+// const drink = age >= 18 ? "sör" : "üdítő";
 
-console.log(drink);
+// console.log(drink);
+
+// let hasDriversLicense = false;
+// const passTest = igaz;
+
+// if (passTest) {
+//    hasDriversLicense = true;
+// }
+
+// if (hasDriversLicense) {
+//     console.log("vezethetek");
+// }
+
+// const interface = "HangKártya";
+// const private = 23;
+
+
+// function logger() {
+//     console.log("a nevem talabér");
+//  }
+ 
+//  logger();
+//  logger();
+//  logger();
+
+
+
+// function fruitProcessor(apples, oranges) {
+//     // console.log(apples, oranges)
+//     const juice = `Gyümölcslé ${apples} alma és ${oranges} narancs felhasználásával készült.`;
+//     return juice;
+// }
+
+// fruitProcessor(5, 0);
+
+// const appleJuice = fruitProcessor(5, 0);
+
+// const appleOrangeJuice = fruitProcessor(2, 4);
+// console.log(appleJuice);
+
+// function calcAge1(birthYear) {
+//     const age = 2026 - birthYear;
+//     return age;
+// }
+
+// const age1 = calcAge1(2009);
+// console.log(age1);
