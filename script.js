@@ -191,10 +191,47 @@
 // const appleOrangeJuice = fruitProcessor(2, 4);
 // console.log(appleJuice);
 
+
+// console.log(calcAge1(2009))
+
+
+
 // function calcAge1(birthYear) {
 //     const age = 2026 - birthYear;
 //     return age;
 // }
 
-// const age1 = calcAge1(2009);
+// const age1 = calcAge1(1999);
 // console.log(age1);
+
+// const calcAge2 = function (birthYear) {
+//       return 2026 - birthYear;
+//   }
+
+// const age2 = calcAge2(1999);
+// console.log(age2);
+
+
+// const calcAge3 = birthYear => 2026 - birthYear;
+
+// const age3 = calcAge3(1999);
+// console.log(age3);
+
+
+// const yearUntilRetirement = birthYear =>{
+//   const age = 2026 - birthYear;
+//   const retirement = 65 - age;
+//   return retirement;
+// } 
+
+// console.log(yearUntilRetirement(2009));
+
+const yearUntilRetirement = (birthYear, firstName) => {
+  const age = 2026 - birthYear;
+  const retirement = 65 - age;
+  return `${firstName} ${retirement} év van hátra a nyugdíjig`;
+}
+
+console.log('' + yearUntilRetirement(2009, 'Talabér-nek'));
+
+logger();
