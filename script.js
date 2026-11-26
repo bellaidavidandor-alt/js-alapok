@@ -226,12 +226,52 @@
 
 // console.log(yearUntilRetirement(2009));
 
-const yearUntilRetirement = (birthYear, firstName) => {
-  const age = 2026 - birthYear;
-  const retirement = 65 - age;
-  return `${firstName} ${retirement} év van hátra a nyugdíjig`;
-}
+// const yearUntilRetirement = (birthYear, firstName) => {
+//   const age = 2026 - birthYear;
+//   const retirement = 65 - age;
+//   return `${firstName} ${retirement} év van hátra a nyugdíjig`;
+// }
 
-console.log('' + yearUntilRetirement(2009, 'Talabér-nek'));
+// console.log('' + yearUntilRetirement(2009, 'Talabér-nek'));
+// function multiplyByFour(fruit){
+    
+//         return fruit * 4;
+// }
 
-logger();
+
+// function fruitProcessor(apples, oranges) {
+//     const applePieces = multiplyByFour(apples);
+//     const orangePieces = multiplyByFour(oranges);
+//     const juice = `Gyümölcslé ${applePieces} alma darabbol és ${orangePieces} narancs darabbol felhasználásával készült.`;
+//   return juice;
+// }
+// console.log(fruitProcessor(2, 3));
+
+
+
+// const calcAge = function (birthYear) {
+//     return 2026 - birthYear;
+// }
+
+// const yearsUntilRetirement = function (birthYear, firstName) {
+    
+//         const age = calcAge(birthYear);
+//         const retirement = 65 - age;
+    
+//         if (retirement > 0) {
+//             console.log(`${firstName} ${retirement} év van hátra a nyugdíjig`);
+//             return retirement;
+//         } else {
+//             console.log(`${firstName} már nyugdíjas!`);
+//             return -1;
+//         }
+//     }
+
+//     console.log(yearsUntilRetirement(2009, 'Talabér'));
+//     console.log(yearsUntilRetirement(1968, 'Bazsi'));
+//     console.log(yearsUntilRetirement(1985, 'david'));
+
+
+const friends= ['Talabér', 'Bazsi', 'David','martin','tanár úr'];
+console.log(friends);
+console.log(friends[2]);
