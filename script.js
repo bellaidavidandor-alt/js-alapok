@@ -272,6 +272,46 @@
 //     console.log(yearsUntilRetirement(1985, 'david'));
 
 
-const friends= ['Talabér', 'Bazsi', 'David','martin','tanár úr'];
+// const friends= ['Talabér', 'Bazsi', 'David','martin','tanár úr'];
+// console.log(friends);
+// console.log(friends[2]);
+// console.log(friends.length);
+// console.log(friends[friends.length -1]);
+
+// friends[2] = 'Olivér';
+// console.log(friends);
+
+
+// const firstName = 'János';
+// const janos = [firstName, 'Kovács', 1991,"KábelDugdosó", friends];
+
+// console.log(janos[janos.length -1].length);
+
+// const calcAge = function (birthYear) {
+//     return 2026 - birthYear;
+// }
+
+// const years = [1987, 1967, 2009 , 2011 , 2020 , 2027]
+
+// console.log(calcAge(years));
+// console.log(calcAge(years[1]));
+// console.log(calcAge(years[years.length - 1]));
+
+const friends= ['Talabér', 'Tekla', 'Tóbiás'];
 console.log(friends);
-console.log(friends[2]);
+console.log(friends.length);
+
+const NewLenght = friends.push("Martin");
+console.log(friends);
+console.log(NewLenght);
+const NewLenght2 = friends.unshift("Zsombor");
+console.log(friends);
+console.log(friends.length);
+
+const popped = friends.pop();
+console.log(popped);
+console.log(friends);
+
+const shifted = friends.shift();
+console.log(shifted);
+console.log(friends);
