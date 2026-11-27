@@ -315,3 +315,16 @@ console.log(friends);
 const shifted = friends.shift();
 console.log(shifted);
 console.log(friends);
+
+console.log(friends.indexOf("Dávid"));
+console.log(friends.indexOf("Tóbiás"));
+
+console.log(friends.includes("Dávid"));
+console.log(friends.includes("Tóbiás"));
+
+if (friends.includes("Tóbiás")) {
+    console.log("Tóbiás a barátok között van.");
+    console.log(friends.indexOf("Tóbiás"));
+} else {
+    console.log("Tóbiás nem a barátok között van.");
+}
