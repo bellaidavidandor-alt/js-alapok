@@ -297,34 +297,63 @@
 // console.log(calcAge(years[1]));
 // console.log(calcAge(years[years.length - 1]));
 
-const friends= ['Talabér', 'Tekla', 'Tóbiás'];
-console.log(friends);
-console.log(friends.length);
+// const friends= ['Talabér', 'Tekla', 'Tóbiás'];
+// console.log(friends);
+// console.log(friends.length);
 
-const NewLenght = friends.push("Martin");
-console.log(friends);
-console.log(NewLenght);
-const NewLenght2 = friends.unshift("Zsombor");
-console.log(friends);
-console.log(friends.length);
+// const NewLenght = friends.push("Martin");
+// console.log(friends);
+// console.log(NewLenght);
+// const NewLenght2 = friends.unshift("Zsombor");
+// console.log(friends);
+// console.log(friends.length);
 
-const popped = friends.pop();
-console.log(popped);
-console.log(friends);
+// const popped = friends.pop();
+// console.log(popped);
+// console.log(friends);
 
-const shifted = friends.shift();
-console.log(shifted);
-console.log(friends);
+// const shifted = friends.shift();
+// console.log(shifted);
+// console.log(friends);
 
-console.log(friends.indexOf("Dávid"));
-console.log(friends.indexOf("Tóbiás"));
+// console.log(friends.indexOf("Dávid"));
+// console.log(friends.indexOf("Tóbiás"));
 
-console.log(friends.includes("Dávid"));
-console.log(friends.includes("Tóbiás"));
+// console.log(friends.includes("Dávid"));
+// console.log(friends.includes("Tóbiás"));
 
-if (friends.includes("Tóbiás")) {
-    console.log("Tóbiás a barátok között van.");
-    console.log(friends.indexOf("Tóbiás"));
-} else {
-    console.log("Tóbiás nem a barátok között van.");
-}
+// if (friends.includes("Tóbiás")) {
+//     console.log("Tóbiás a barátok között van.");
+//     console.log(friends.indexOf("Tóbiás"));
+// } else {
+//     console.log("Tóbiás nem a barátok között van.");
+// }
+
+const janos = {
+    firtstname: "János",
+    lastname: "Kovács",
+    age : 2027 - 1991,
+    job: "KábelDugdosó",
+    baratai: ["Talabér", "Bazsi", "David"]
+    }
+    
+    console.log(janos);
+    console.log (janos.lastname);
+    console.log(janos["lastname"]);
+    const nameKey = "name";
+
+    console.log(janos["last" + nameKey]);
+    console.log(janos["firtst" + nameKey]);
+
+    const interestedIn = prompt("Mit szeretnél tudni Jánosról? (firstname, lastname, age, job, baratai)");
+
+    if (janos[interestedIn]) {
+        console.log(janos[interestedIn]);
+    } else {
+        console.log("Nincs ilyen tulajdonság Jánosnál");
+    }
+
+    janos.location = "Ecseg";
+    janos["twitter"] = "@janoskovacs";
+
+    console.log(janos);
