@@ -329,31 +329,47 @@
 //     console.log("Tóbiás nem a barátok között van.");
 // }
 
-const janos = {
-    firtstname: "János",
-    lastname: "Kovács",
-    age : 2027 - 1991,
-    job: "KábelDugdosó",
-    baratai: ["Talabér", "Bazsi", "David"]
-    }
+// const janos = {
+//     firtstname: "János",
+//     lastname: "Kovács",
+//     age : 2027 - 1991,
+//     job: "KábelDugdosó",
+//     baratai: ["Talabér", "Bazsi", "David"]
+//     }
     
-    console.log(janos);
-    console.log (janos.lastname);
-    console.log(janos["lastname"]);
-    const nameKey = "name";
+//     console.log(janos);
+//     console.log (janos.lastname);
+//     console.log(janos["lastname"]);
+//     const nameKey = "name";
 
-    console.log(janos["last" + nameKey]);
-    console.log(janos["firtst" + nameKey]);
+//     console.log(janos["last" + nameKey]);
+//     console.log(janos["firtst" + nameKey]);
 
-    const interestedIn = prompt("Mit szeretnél tudni Jánosról? (firstname, lastname, age, job, baratai)");
+//     const interestedIn = prompt("Mit szeretnél tudni Jánosról? (firstname, lastname, age, job, baratai)");
 
-    if (janos[interestedIn]) {
-        console.log(janos[interestedIn]);
-    } else {
-        console.log("Nincs ilyen tulajdonság Jánosnál");
+//     if (janos[interestedIn]) {
+//         console.log(janos[interestedIn]);
+//     } else {
+//         console.log("Nincs ilyen tulajdonság Jánosnál");
+//     }
+
+//     janos.location = "Ecseg";
+//     janos["twitter"] = "@janoskovacs";
+
+//     console.log(janos);
+const janos={
+    firstname: "János",
+    lastname: "Kovács",
+    birthyear: 1991,
+    job: "Kábeldugdosó",
+    friends: ['Balázs', 'Talabér', 'SAEH', 'Ungi Tamás'],
+    hasDriversLincense: true,
+
+    calcAge:function () {
+        this.age = 2026 - this.birthyear;
+        return this.age;
     }
+};
+console.log(janos['calcAge'](1991));
+console.log(janos.age);
 
-    janos.location = "Ecseg";
-    janos["twitter"] = "@janoskovacs";
-
-    console.log(janos);
