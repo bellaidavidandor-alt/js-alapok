@@ -373,3 +373,16 @@ const janos={
 console.log(janos['calcAge'](1991));
 console.log(janos.age);
 
+for (let rep = 1; rep <= 10; rep++) {
+    console.log(`Ismétlés száma: ${rep}`);
+}
+const janosArray = [
+    'János',
+    'Kovács',
+    2026 - 1991,
+    'Kábeldugdosó',
+    ['Balázs', 'Talabér', 'SAEH', 'Ungi Tamás'],
+    true
+];
+
+console.log(janos.array[i])
