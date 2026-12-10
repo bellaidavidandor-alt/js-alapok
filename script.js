@@ -357,25 +357,25 @@
 //     janos["twitter"] = "@janoskovacs";
 
 //     console.log(janos);
-const janos={
-    firstname: "János",
-    lastname: "Kovács",
-    birthyear: 1991,
-    job: "Kábeldugdosó",
-    friends: ['Balázs', 'Talabér', 'SAEH', 'Ungi Tamás'],
-    hasDriversLincense: true,
+// const janos = {
+//     firstname: "János",
+//     lastname: "Kovács",
+//     birthyear: 1991,
+//     job: "Kábeldugdosó",
+//     friends: ['Balázs', 'Talabér', 'SAEH', 'Ungi Tamás'],
+//     hasDriversLincense: true,
 
-    calcAge:function () {
-        this.age = 2026 - this.birthyear;
-        return this.age;
-    }
-};
-console.log(janos['calcAge'](1991));
-console.log(janos.age);
+//     calcAge: function () {
+//         this.age = 2026 - this.birthyear;
+//         return this.age;
+//     }
+// };
+// console.log(janos['calcAge'](1991));
+// console.log(janos.age);
 
-for (let rep = 1; rep <= 10; rep++) {
-    console.log(`Ismétlés száma: ${rep}`);
-}
+// for (let rep = 1; rep <= 10; rep++) {
+//     console.log(`Ismétlés száma: ${rep}`);
+
 const janosArray = [
     'János',
     'Kovács',
@@ -385,4 +385,35 @@ const janosArray = [
     true
 ];
 
-console.log(janos.array[i])
+// console.log(janos.array[i])
+
+
+
+
+const types = [];
+
+for (let i = 0; i < janosArray.length; i++ ){
+    console.log(janosArray[i],typeof janosArray[i]);
+}
+
+console.log(types);
+
+console.log('---csak szöveg---');
+for (let i = 0; i < janosArray.length; i++ ){
+    if (typeof janosArray[i] !== 'string') continue;
+    console.log(janosArray[i],typeof janosArray[i]);
+}
+
+function generateCaptcha() {
+    const characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
+    let captcha = '';
+    for (let i = 0; i < 6; i++) {
+        const randomIndex = Math.floor(Math.random() * characters.length);
+        captcha += characters[randomIndex];
+    }
+    return captcha;
+}
+
+const captcha = generateCaptcha();
+console.log(`Your CAPTCHA is: ${captcha}`);
+
