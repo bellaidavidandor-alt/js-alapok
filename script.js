@@ -423,10 +423,38 @@
 //     }
 // }
 
-let rep = 100;
+// let rep = 100;
 
-while (rep <= 10)
-{
-    console.log(rep);
-    rep++;
+// while (rep <= 10)
+// {
+//     console.log(rep);
+//     rep++;
+// }
+
+// let dice = Math.trunc(Math.random() * 6 + 1);
+// console.log(dice);
+
+// while (dice !== 6) {
+//     console.log(`Ezt dobtad: ${dice}`);
+//     dice = Math.trunc(Math.random() * 6 + 1);
+// }
+
+// if (dice === 6) console.log("A dobásod: 6, vége a játéknak!");
+
+const calcTip = function (bill) {
+  return bill >= 50 && bill <= 300 ? bill * 0.15 : bill * 0.2;
+};
+
+bills = [22, 295, 176, 440, 37, 105, 10, 1100, 86, 52];
+totals = [];
+tips = [];
+for (let i = 0; i < bills.length; i++) {
+    const tip = calcTip(bills[i]);
+    totals.push(bills[i] + tip);
+    borravalok.push(bills[i] + tip);
+    tips.push(tip);
 }
+
+console.log('ezek a borravalók:', borravalok);
+console.log('ezek a számlák:', bills);
+console.log('ez a végösszegek:', totals);
