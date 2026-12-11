@@ -376,44 +376,57 @@
 // for (let rep = 1; rep <= 10; rep++) {
 //     console.log(`Ismétlés száma: ${rep}`);
 
-const janosArray = [
-    'János',
-    'Kovács',
-    2026 - 1991,
-    'Kábeldugdosó',
-    ['Balázs', 'Talabér', 'SAEH', 'Ungi Tamás'],
-    true
-];
+// const janosArray = [
+//     'János',
+//     'Kovács',
+//     2026 - 1991,
+//     'Kábeldugdosó',
+//     ['Balázs', 'Talabér', 'SAEH', 'Ungi Tamás'],
+//     true
+// ];
 
 // console.log(janos.array[i])
 
 
 
 
-const types = [];
+// const types = [];
 
-for (let i = 0; i < janosArray.length; i++ ){
-    console.log(janosArray[i],typeof janosArray[i]);
+// for (let i = 0; i < janosArray.length; i++ ){
+//     console.log(janosArray[i],typeof janosArray[i]);
+// }
+
+// console.log(types);
+
+// console.log('---csak szöveg---');
+// for (let i = 0; i < janosArray.length; i++ ){
+//     if (typeof janosArray[i] !== 'string') continue;
+//     console.log(janosArray[i],typeof janosArray[i]);
+// }
+
+
+// console.log('---megállás az első számnál---');
+// for (let i = 0; i < janosArray.length; i++ ){
+//     if (typeof janosArray[i] === 'number') break;
+//     console.log(janosArray[i],typeof janosArray[i]);
+// }
+// console.log('---visszafelé---');
+
+// for (let i = janosArray.length - 1; i >= 0; i-- ){
+//     console.log(i, janosArray[i]);
+// }
+
+// for ( let ser = 1; ser<=4; ser++){
+//     console.log(`Sor száma: ${ser}`);
+//     for (let rep = i; rep <=6; rep++){
+//         console.log(`Ismétlés száma: ${rep}`);
+//     }
+// }
+
+let rep = 100;
+
+while (rep <= 10)
+{
+    console.log(rep);
+    rep++;
 }
-
-console.log(types);
-
-console.log('---csak szöveg---');
-for (let i = 0; i < janosArray.length; i++ ){
-    if (typeof janosArray[i] !== 'string') continue;
-    console.log(janosArray[i],typeof janosArray[i]);
-}
-
-function generateCaptcha() {
-    const characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
-    let captcha = '';
-    for (let i = 0; i < 6; i++) {
-        const randomIndex = Math.floor(Math.random() * characters.length);
-        captcha += characters[randomIndex];
-    }
-    return captcha;
-}
-
-const captcha = generateCaptcha();
-console.log(`Your CAPTCHA is: ${captcha}`);
-
